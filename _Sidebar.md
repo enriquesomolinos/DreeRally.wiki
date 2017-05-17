@@ -1,6 +1,6 @@
 * File format
-   + Bpa files
-   + PAL files
+   + [BPA files](bpa-files)
+   + [PAL files](pal-files)
    + BPK files
    + CMF files
    + S3M files
