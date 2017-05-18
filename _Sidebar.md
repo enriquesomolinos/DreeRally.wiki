@@ -1,7 +1,7 @@
 * File format
   + [BPA files](bpa-files)
   + [PAL files](pal-files)
-  + HAF files
+  + [HAF files](haf-files)
   + BPK files
   + CMF files
   + S3M files
