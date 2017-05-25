@@ -1,6 +1,7 @@
 Let's start with the circuit order and car type order:
 
 | Circuit | Id
+|-----         |-----   
 | SUBURBIA_CIRCUIT|0
 | DOWNTOWN_CIRCUIT| 1
 | UTOPIA_CIRCUIT| 2
@@ -21,17 +22,14 @@ Let's start with the circuit order and car type order:
 | BORNEO_CIRCUIT| 17
 
 | Car     | Id
-| Car     | Id
-| Car     | Id
-| Car     | Id
-| Car     | Id
+|-----    |-----   
+| VAGABOND |0
+| DERVISH |1 
+| SENTINEL |2
+| SHRIEKER |3
+| WRAITH |4
+| DELIVERATOR |5
 
-	VAGABOND = 0,
-	 DERVISH = 1,
-	 SENTINEL = 2,
-	 SHRIEKER = 3,
-	 WRAITH = 4,
-DELIVERATOR =5
 
 The circuit records structure defined in the config file is as follows:
 
