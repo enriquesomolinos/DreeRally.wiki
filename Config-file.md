@@ -25,7 +25,7 @@ THe structure is as follows:
 |66            |4            |?
 |70            |4            |?
 |74            |4            |?
-|78            |2592         |[Circuit record](record-file)
+|78            |2592         |[Circuit record](Circuit-records)
 |2670          |200          |[Hall of fame record](hof-file)
 |2870          |4            |Acceletate key
 |2874          |4            |Brake key
