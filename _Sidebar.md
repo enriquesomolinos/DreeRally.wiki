@@ -10,5 +10,5 @@
   + BIN files
   + [Savegame files](savegame-file)
   + [Config file](config-file)
-     + [Circuit record](record-file)
+     + [Circuit record](Circuit-records)
      + [Hall of fame record](hof-file)
