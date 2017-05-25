@@ -9,4 +9,4 @@
   + TAB files
   + BIN files
   + [Savegame files](savegame-file)
-  + Config file
+  + [Config file](config-file)
