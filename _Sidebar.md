@@ -8,5 +8,5 @@
   + DAT files
   + TAB files
   + BIN files
-  + Savegame files
+  + [Savegame files](savegame-file)
   + Config file
