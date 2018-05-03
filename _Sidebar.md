@@ -5,9 +5,13 @@
   + BPK files
   + CMF files
   + S3M files
-  + DAT files
-  + TAB files
-  + BIN files
+  + Track files 
+    * DAT files
+    * TAB files
+    * BIN files
+    * INF files
+    * BPK files
+    * [PAL files](pal-files)
   + [Savegame files](savegame-file)
   + [Config file](config-file)
      + [Circuit record](Circuit-records)
