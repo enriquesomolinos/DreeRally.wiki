@@ -1,6 +1,6 @@
 I think the file dr.cfg is the only file in this game that there is not crypted!
 
-THe structure is as follows:
+The structure is as follows:
 
 | Offset (byte)| Size (bytes)| Information   
 |-----         |-----        |-----
