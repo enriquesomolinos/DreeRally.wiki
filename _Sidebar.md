@@ -8,7 +8,6 @@
   + Track files 
     * DAT files
     * TAB files
-    * BIN files
     * [INF files](INF-files)
     * BPK files
     * [PAL files](pal-files)
