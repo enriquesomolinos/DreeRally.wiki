@@ -11,9 +11,9 @@
     * [TRX-FLIP.PAL](Track-palette-flip)
     * [TRX-IMA.BPK](Track-image-file)
     * [TRX-LIT.TAB](Track-light-mask-file)
-    * TRX-LR1.BPK
+    * [TRX-LR1.BPK](Track-ia-routes-file)
     * TRX-MAS.BPK
-    * TRX-OHI.DAT
+    * [TRX-OHI.DAT](Track-optimal-route-file)
     * TRX-SCE.BPK
     * [TRX-SHA.BPK](Tracks-shadows-file)
     * TRX-SKI.TAB
