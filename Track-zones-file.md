@@ -10,4 +10,6 @@ This file contains the zones that the circuit is divided. This allow to determin
 |0              | 778                                 | not used (probably a palette)
 | 778           | circuitHeight/4 * circuitWidth/4    | the zones
 
-So, this file is only a matrix with values from 0 to the number of zones defined in the TRX_inf.bin file. Also circuitHeight and circuitWidth is defined in TRX_inf.bin
+So, this file is only a matrix with values from 0 to the number of zones defined in the TRX_inf.bin file. The zone with value 0 is the initial.
+
+Also circuitHeight and circuitWidth is defined in TRX_inf.bin
