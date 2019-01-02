@@ -8,7 +8,7 @@
   + Track files 
     * TRX-BLO.TAB
     * TRX-DRV.DAT
-    * TRX-FLIP.PAL(Track-palette-flip)
+    * [TRX-FLIP.PAL](Track-palette-flip)
     * TRX-IMA.BPK
     * TRX-LIT.TAB
     * TRX-LR1.BPK
