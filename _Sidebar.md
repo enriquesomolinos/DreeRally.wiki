@@ -10,7 +10,7 @@
     * TRX-DRV.DAT
     * [TRX-FLIP.PAL](Track-palette-flip)
     * TRX-IMA.BPK
-    * TRX-LIT.TAB
+    * [TRX-LIT.TAB](Track-light-mask-file)
     * TRX-LR1.BPK
     * TRX-MAS.BPK
     * TRX-OHI.DAT
