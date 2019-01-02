@@ -7,7 +7,7 @@
   + S3M files
   + Track files 
     * TRX-BLO.TAB
-    * TRX-DRV.DAT
+    * [TRX-DRV.DAT](Track-ia-driving-file)
     * [TRX-FLIP.PAL](Track-palette-flip)
     * [TRX-IMA.BPK](Track-image-file)
     * [TRX-LIT.TAB](Track-light-mask-file)
