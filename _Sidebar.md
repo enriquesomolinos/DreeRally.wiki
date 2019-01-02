@@ -8,7 +8,7 @@
   + Track files 
     * TRX-BLO.TAB
     * TRX-DRV.DAT
-    * TRX-FLIP.PAL
+    * TRX-FLIP.PAL(Track-palette-flip)
     * TRX-IMA.BPK
     * TRX-LIT.TAB
     * TRX-LR1.BPK
@@ -19,7 +19,6 @@
     * TRX-SKI.TAB
     * TRX-VAI.BPK
     * [TRX-INF.BIN](INF-files)
-    * [PAL files](pal-files)
   + [Savegame files](savegame-file)
   + [Config file](config-file)
      + [Circuit record](Circuit-records)
