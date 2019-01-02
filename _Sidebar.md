@@ -22,4 +22,4 @@
   + [Savegame files](savegame-file)
   + [Config file](config-file)
      + [Circuit record](Circuit-records)
-     + [Hall of fame record](hof-file)
+     + [Hall of fame record](Hall-of-fame)
