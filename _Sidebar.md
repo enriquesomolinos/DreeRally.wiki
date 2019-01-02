@@ -17,7 +17,7 @@
     * TRX-SCE.BPK
     * [TRX-SHA.BPK](Tracks-shadows-file)
     * TRX-SKI.TAB
-    * TRX-VAI.BPK
+    * [TRX-VAI.BPK](Track-zones-file)
     * [TRX-INF.BIN](INF-files)
   + [Savegame files](savegame-file)
   + [Config file](config-file)
