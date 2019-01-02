@@ -35,4 +35,17 @@ The circuit records structure defined in the config file is as follows:
 
 | Offset (byte)| Size (bytes)| Information   
 |-----         |-----        |-----
-|0             |-            |
+|0             |24           | Record for circuit 0, car 0 (SUBURBIA_CIRCUIT, VAGABOUND)
+|24            |24           | Record for circuit 0, car 1 (SUBURBIA_CIRCUIT, DERVISH )
+|48            |24           | Record for circuit 0, car 2 (SUBURBIA_CIRCUIT, SENTINEL)
+|....          |....         |.....
+|              |24           | Record for circuit 17, car 5 (BORNEO, DELIVERATOR)
+
+
+Each circuit record is defined as follows (24 bytes): 
+| Offset (byte)| Size (bytes)| Information   
+|-----         |-----        |-----
+|0             |12           | Driver name
+|12            |4            | Record minutes
+|16            |4            | Record seconds
+|20            |4            | Record miliseconds
