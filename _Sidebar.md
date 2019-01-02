@@ -6,10 +6,19 @@
   + CMF files
   + S3M files
   + Track files 
-    * DAT files
-    * TAB files
-    * [INF files](INF-files)
-    * BPK files
+    * TRX-BLO.TAB
+    * TRX-DRV.DAT
+    * TRX-FLIP.PAL
+    * TRX-IMA.BPK
+    * TRX-LIT.TAB
+    * TRX-LR1.BPK
+    * TRX-MAS.BPK
+    * TRX-OHI.DAT
+    * TRX-SCE.BPK
+    * TRX-SHA.BPK
+    * TRX-SKI.TAB
+    * TRX-VAI.BPK
+    * [TRX-INF.BIN](INF-files)
     * [PAL files](pal-files)
   + [Savegame files](savegame-file)
   + [Config file](config-file)
