@@ -43,6 +43,7 @@ The circuit records structure defined in the config file is as follows:
 
 
 Each circuit record is defined as follows (24 bytes): 
+
 | Offset (byte)| Size (bytes)| Information   
 |-----         |-----        |-----
 |0             |12           | Driver name
