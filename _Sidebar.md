@@ -12,7 +12,7 @@
     * [TRX-IMA.BPK](Track-image-file)
     * [TRX-LIT.TAB](Track-light-mask-file)
     * [TRX-LR1.BPK](Track-ia-routes-file)
-    * TRX-MAS.BPK
+    * [TRX-MAS.BPK](Track-mask-file)
     * [TRX-OHI.DAT](Track-optimal-route-file)
     * TRX-SCE.BPK
     * [TRX-SHA.BPK](Tracks-shadows-file)
