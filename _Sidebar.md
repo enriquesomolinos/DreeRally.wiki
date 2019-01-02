@@ -15,7 +15,7 @@
     * TRX-MAS.BPK
     * TRX-OHI.DAT
     * TRX-SCE.BPK
-    * [TRX-SHA.BPK] (Tracks-shadows-file)
+    * [TRX-SHA.BPK](Tracks-shadows-file)
     * TRX-SKI.TAB
     * TRX-VAI.BPK
     * [TRX-INF.BIN](INF-files)
