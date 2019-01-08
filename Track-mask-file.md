@@ -15,14 +15,14 @@ Terrain values:
 | 2              |-----    
 | 3              |-----    
 | 4              |-----    
-| 5              |-----    
-| 6              |-----    
-| 7              |-----    
+| 5              | speed = speed -speed   
+| 6              | speed = speed -speed * 0.11111111    
+| 7              | speed = speed -speed * 0.050000001     
 | 8              |-----    
 | 9              |-----    
 | 10             |-----    
-| 11             |TURBO_ZONE
+| 11             | TURBO ZONE, speed = speed + speed * 0.013333334
 | 12             |-----    
-| 13             |-----    
-| 14             |-----    
-| 15              |-----    
+| 13             | speed = speed - speed * 0.033333335. Random car direction  
+| 14             | speed = speed -speed *  0.025   
+| 15             |-----    
