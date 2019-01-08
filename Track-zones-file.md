@@ -7,7 +7,8 @@ This file contains the zones that the circuit is divided. This allow to determin
 
 | Offset (byte) | Size (bytes)                        | Information
 |-----          |-----                                |-----  
-|0              | 778                                 | not used (probably a palette)
+|0              | 10                                  | [RIX3-header](rix-header) 
+| 10            | 768                                 | Circuit palette (not used in game)
 | 778           | circuitHeight/4 * circuitWidth/4    | the zones
 
 So, this file is only a matrix with values from 0 to the number of zones defined in the TRX_inf.bin file. The zone with value 1 is the initial. The value 0 defined the out of track zone.
