@@ -14,7 +14,7 @@
     * [TRX-LR1.BPK](Track-ia-routes-file)
     * [TRX-MAS.BPK](Track-mask-file)
     * [TRX-OHI.DAT](Track-optimal-route-file)
-    * TRX-SCE.BPK
+    * [TRX-SCE.BPK](Track-sce-file)
     * [TRX-SHA.BPK](Tracks-shadows-file)
     * TRX-SKI.TAB
     * [TRX-VAI.BPK](Track-zones-file)
